@@ -30,12 +30,13 @@ In the class "Functions_GUI" we can make a collections of functions. This class 
 
 1) Equals: Returns true if a given object is a Functions_GUI, is the same size as this Functions_GUI, and this contains all the functions in the given Functions_GUI.
 
-2) InitFromFile:
+2) InitFromFile: By giving string file name this function do parsing to this class. 
 
-3) SaveToFile:
+3) SaveToFile: We create file and put inside him all our function collection.
 
 4) DrawFunctions: In this method, we receive five parameters: width, the width of the opened window, in pixels; height, the height of the opened window in pixels; rx, the range of the x axis; ry, the range of the y axis; and resolution, how fluid the drawing will be. First, the function sets the size of the window with the parameters we got. Then, it calculate all the variable it needs for the drawing. The resolution is the number of steps there will be in the function. The size of every step depends on the resolution and rx. 
 Next, the function draws the lines, wirtes the number of each line, and draws the x axis and y axis in a bolder font. Only now, when the preparation is over, the function goes over every function in the collection, calculates the dots (x,y) and finds their place on the window. At the end, we draw a line between (x,f(x)) and (x+step,f(x+step)).
 
-5) DrawFunctions from a Json file:
- 
+5) DrawFunctions from a Json file: We are using external library of Google that called Gson:https://sites.google.com/site/gson/gson-user-guide.
+We simply take the given file and if it is json file we convert that file to string and parse the whole string to parametes such as:width,height,Range x,Range y and resolution.
+Now our case is simple because we can use the above "DrawFunctions" function.
